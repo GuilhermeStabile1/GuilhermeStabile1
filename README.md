@@ -35,7 +35,7 @@ Sou **Data Engineer** na **F1RST Tecnologia**, no time de Engenharia de Dados do
 
 | Projeto | Descrição | Stack |
 |---|---|---|
-| [**pipeline-bcb**](https://github.com/GuilhermeStabile1/pipeline-bcb) | Ingestão da Selic, do dólar e do IPCA pela API do Banco Central, com camadas Bronze e Silver e validações de qualidade | PySpark · Delta Lake · Databricks |
+| **pipeline-bcb** _(em breve)_ | Ingestão da Selic, do dólar e do IPCA pela API do Banco Central, com camadas Bronze e Silver e validações de qualidade | PySpark · Delta Lake · Databricks |
 
 ## 🏅 Certificações
 
