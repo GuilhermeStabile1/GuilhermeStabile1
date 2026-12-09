@@ -28,6 +28,8 @@ Sou **Data Engineer** na **F1RST Tecnologia**, no time de Engenharia de Dados do
 <img src="https://img.shields.io/badge/Control--M-1F2937?style=flat-square"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/HTML%2FCSS-E34F26?style=flat-square&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white"/>
 </p>
 
@@ -38,6 +40,8 @@ Sou **Data Engineer** na **F1RST Tecnologia**, no time de Engenharia de Dados do
 | **pipeline-bcb** _(em breve)_ | Ingestão da Selic, do dólar e do IPCA pela API do Banco Central, com camadas Bronze e Silver e validações de qualidade | PySpark · Delta Lake · Databricks |
 | [**gerador-de-senhas**](https://github.com/GuilhermeStabile1/gerador-de-senhas) | Senhas fortes e fáceis de lembrar, 100% offline, com interface moderna | Python · CustomTkinter · secrets |
 | [**calculadora-python**](https://github.com/GuilhermeStabile1/calculadora-python) | Calculadora com interface moderna, sem `eval` e com testes automatizados | Python · CustomTkinter · pytest |
+| [**consulta-cep**](https://github.com/GuilhermeStabile1/consulta-cep) · [site](https://guilhermestabile1.github.io/consulta-cep/) | Consulta de endereço por CEP com interface animada | HTML · CSS · JavaScript · API ViaCEP |
+| [**validador-cpf**](https://github.com/GuilhermeStabile1/validador-cpf) · [site](https://guilhermestabile1.github.io/validador-cpf/) | Validação de CPF em tempo real, explicando o algoritmo | HTML · CSS · JavaScript |
 
 ## 🏅 Certificações
 
