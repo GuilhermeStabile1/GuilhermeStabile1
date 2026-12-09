@@ -41,7 +41,6 @@ Sou **Data Engineer** na **F1RST Tecnologia**, no time de Engenharia de Dados do
 | [**gerador-de-senhas**](https://github.com/GuilhermeStabile1/gerador-de-senhas) | Senhas fortes e fáceis de lembrar, 100% offline, com interface moderna | Python · CustomTkinter · secrets |
 | [**calculadora-python**](https://github.com/GuilhermeStabile1/calculadora-python) | Calculadora com interface moderna, sem `eval` e com testes automatizados | Python · CustomTkinter · pytest |
 | [**consulta-cep**](https://github.com/GuilhermeStabile1/consulta-cep) · [site](https://guilhermestabile1.github.io/consulta-cep/) | Consulta de endereço por CEP com interface animada | HTML · CSS · JavaScript · API ViaCEP |
-| [**validador-cpf**](https://github.com/GuilhermeStabile1/validador-cpf) · [site](https://guilhermestabile1.github.io/validador-cpf/) | Validação de CPF em tempo real, explicando o algoritmo | HTML · CSS · JavaScript |
 
 ## 🏅 Certificações
 
